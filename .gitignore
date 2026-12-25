@@ -1,0 +1,66 @@
+
+# Node.js dependencies
+node_modules/
+
+# Electron generated builds
+dist/
+out/
+release/
+*.exe
+*.msi
+*.dmg
+*.AppImage
+*.blockmap
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+secrets.json
+credentials.json
+config.local.json
+*.pem
+*.key
+*.pfx
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+user-data/
+userData/
+local-data/
+backups/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cache and temporary files
+.cache/
+.npm/
+temp/
+tmp/
+*.tmp
+
+# Testing and coverage
+coverage/
+.nyc_output/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Compressed project backups
+*.zip
+*.rar
+*.7z
